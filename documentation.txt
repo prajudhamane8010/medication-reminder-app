@@ -1,0 +1,10 @@
+Medication Reminder App Documentation
+
+Modules:
+1. Medicine Reminder
+2. Notifications
+3. Dashboard
+4. Database Connectivity
+
+Objective:
+To help users take medicines on time using reminder notifications.
